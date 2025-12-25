@@ -1,0 +1,152 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Register - LearnHub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    /* General styles */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: url("https://png.pngtree.com/thumb_back/fh260/background/20231008/pngtree-the-innovative-3d-rendering-showcasing-user-account-online-registration-image_13571598.png") no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      position: relative;
+    }
+
+    /* Dark overlay for readability */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 0;
+    }
+
+    /* Card container */
+    .register-container {
+      position: relative;
+      z-index: 1;
+      background-color: rgba(0, 0, 0, 0.65);
+      padding: 30px 40px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      width: 80%;
+      max-width: 300px;
+      text-align: center;
+    }
+
+    .register-container img {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 15px;
+      border-radius: 50%;
+      border: 2px solid #ffd700;
+    }
+
+    .register-container h2 {
+      margin-bottom: 20px;
+      font-size: 2rem;
+      color: #ffd700;
+    }
+
+    /* Input labels */
+    .register-container label {
+      display: block;
+      text-align: left;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+
+    /* Input fields */
+    .register-container input {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      font-size: 1rem;
+      outline: none;
+    }
+
+    .register-container input:focus {
+      border: 2px solid #ffd700;
+      background: #fdfdfd;
+      color: #000;
+    }
+
+    /* Button */
+    .register-container button {
+      width: 100%;
+      padding: 12px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      background: #ffd700;
+      color: #000;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    .register-container button:hover {
+      background: #e6c200;
+      transform: scale(1.05);
+    }
+
+    /* Message */
+    #msg {
+      margin-top: 15px;
+      font-size: 0.95rem;
+      color: #ffdddd;
+    }
+
+    /* Login link */
+    .register-container p {
+      margin-top: 20px;
+    }
+
+    .register-container a {
+      color: #ffd700;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .register-container a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="register-container">
+  
+
+    <h2>Register</h2>
+    <form id="registerForm">
+      <label>Name:</label>
+      <input name="name" type="text" placeholder="Enter your name" required>
+
+      <label>Email:</label>
+      <input name="email" type="email" placeholder="Enter your email" required>
+
+      <label>Password:</label>
+      <input name="password" type="password" placeholder="Enter your password" required>
+
+      <button type="submit">Register</button>
+    </form>
+    <div id="msg"></div>
+    <p>Already have an account? <a href="/login.html">Login</a></p>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

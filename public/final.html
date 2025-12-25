@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>content</title>
+    <style>
+        body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #d9dde2; /* subtle light gray background */
+  color: #222;
+}
+
+/* Header styles */
+header {
+  width: 100%;
+  padding: 25px 0;
+  background: linear-gradient(135deg, #111111, #111111); /* green gradient */
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #6694df;
+  letter-spacing: 1px;
+}
+
+header nav {
+  margin-top: 10px;
+}
+
+header nav a {
+  color: #ffeb3b;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+header nav a:hover {
+  color: #fff;
+  text-shadow: 0 0 5px rgba(255,255,255,0.6);
+}
+
+/* Main content */
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #ffffff; /* white content area */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-top: 30px;
+}
+
+/* Label */
+label {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #0b28a8;
+  text-transform: uppercase;
+}
+
+/* Dropdown */
+select {
+  padding: 12px 18px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 2px solid #1d1e1d;
+  background-color: #e3dde0;
+  cursor: pointer;
+  margin-bottom: 35px;
+  transition: all 0.3s ease;
+}
+
+select:hover {
+  background-color: #e0e7e9;
+  transform: scale(1.05);
+}
+
+/* Videos container */
+#videos {
+  width: 100%;
+  display: grid;
+  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+/* Video boxes */
+.video-box {
+  background-color: #07e8e5;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.video-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.video-box iframe {
+  width: 100%;
+  height: 180px;
+  border-radius: 10px;
+  border: none;
+}
+/* Logout button styles */
+#logoutBtn {
+  align-self: flex-end;
+  background: linear-gradient(135deg, #ff4b2b, #ff416c);
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(255, 65, 108, 0.4);
+}
+
+#logoutBtn:hover {
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  transform: scale(1.08);
+  box-shadow: 0 6px 16px rgba(255, 65, 108, 0.6);
+}
+
+#logoutBtn:active {
+  transform: scale(0.98);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+    </style>
+</head>
+<body>
+    <main>
+         <button id="logoutBtn">Logout</button>
+    <label for="langSelect">𝐒𝐄𝐋𝐄𝐂𝐓 𝐋𝐀𝐍𝐆𝐔𝐀𝐆𝐄</label>
+    <select id="langSelect">
+      <option value="c">𝐂</option>
+      <option value="python">𝐏𝐘𝐓𝐇𝐎𝐍</option>
+      <option value="matlab">𝐌𝐀𝐓𝐋𝐀𝐁</option>
+      <option value="csharp">𝐂#</option>
+      <option value="php">𝐏𝐇𝐏</option>
+      <option value="kotlin">𝐊𝐎𝐓𝐋𝐈𝐍</option>
+      <option value="go">𝐆𝐎</option>
+      <option value="groovy">𝐠𝐫𝐨𝐨𝐯𝐲</option>
+      <option value="typescript">𝐓𝐘𝐏𝐄𝐒𝐂𝐑𝐈𝐏𝐓</option>
+      <option value="scala">𝐒𝐂𝐀𝐋𝐀</option>
+      <option value="perl">𝐏𝐄𝐑𝐋</option>
+      <option value="haskell">𝐇𝐀𝐒𝐊𝐄𝐋𝐋</option>
+      <option value="java">𝐉𝐀𝐕𝐀</option>
+      <option value="lua">𝐋𝐮𝐚</option>
+      <option value="sql">𝐒𝐐𝐋</option>
+      <option value="HTML">𝐇𝐓𝐌𝐋</option>
+      <option value="fortran">𝐅𝐨𝐫𝐭𝐫𝐚𝐧</option>
+    </select>
+    <div id="videos" aria-live="polite"></div>
+  </main>
+  <script src="/js/main.js"></script>
+</body>
+</html>
